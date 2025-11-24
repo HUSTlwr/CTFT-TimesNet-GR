@@ -1,0 +1,1 @@
+As the Gezhouba Dam complex serves as the counter-regulation hub for the Three Gorges Project, the competent authorities impose strict controls on relevant data. For validation purposes, only data from seven test conditions are provided here.If you require any additional data, please contact us via email at lz_yidu@163.com
